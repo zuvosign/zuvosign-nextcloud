@@ -1,0 +1,752 @@
+{
+  "_about": "zs-stores-b-dec23: one source for the words of the Freshdesk and Freshsales app, the Nextcloud app, the Odoo module and the Thunderbird add-on. Each app's build turns it into that platform's own format. Placeholders in braces stay as they are. Register: de Sie, fr vous, es tú, pt-BR você, nl je, it tu (as the browser add-on).",
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "pt-BR",
+    "nl",
+    "it"
+  ],
+  "texts": {
+    "panelTitle": {
+      "en": "Signatures",
+      "de": "Unterschriften",
+      "fr": "Signatures",
+      "es": "Firmas",
+      "pt-BR": "Assinaturas",
+      "nl": "Handtekeningen",
+      "it": "Firme"
+    },
+    "intro": {
+      "en": "Send a PDF from this record for signature and follow it here.",
+      "de": "Senden Sie ein PDF aus diesem Datensatz zur Unterschrift und verfolgen Sie es hier.",
+      "fr": "Envoyez un PDF de cette fiche à signer et suivez-le ici.",
+      "es": "Envía a firmar un PDF de este registro y síguelo desde aquí.",
+      "pt-BR": "Envie um PDF deste registro para assinatura e acompanhe por aqui.",
+      "nl": "Stuur een pdf uit dit record ter ondertekening en volg het hier.",
+      "it": "Invia da firmare un PDF di questo record e seguilo da qui."
+    },
+    "sendTitle": {
+      "en": "Send for signature",
+      "de": "Zur Unterschrift senden",
+      "fr": "Envoyer à signer",
+      "es": "Enviar para firmar",
+      "pt-BR": "Enviar para assinatura",
+      "nl": "Ter ondertekening sturen",
+      "it": "Invia da firmare"
+    },
+    "fileLabel": {
+      "en": "Document",
+      "de": "Dokument",
+      "fr": "Document",
+      "es": "Documento",
+      "pt-BR": "Documento",
+      "nl": "Document",
+      "it": "Documento"
+    },
+    "noPdf": {
+      "en": "There is no PDF on this record yet. Attach one, then open this panel again.",
+      "de": "An diesem Datensatz hängt noch kein PDF. Hängen Sie eines an und öffnen Sie diesen Bereich dann erneut.",
+      "fr": "Aucun PDF n’est encore joint à cette fiche. Joignez-en un, puis rouvrez ce panneau.",
+      "es": "Este registro todavía no tiene ningún PDF. Adjunta uno y vuelve a abrir este panel.",
+      "pt-BR": "Ainda não há nenhum PDF neste registro. Anexe um e abra este painel de novo.",
+      "nl": "Er hangt nog geen pdf aan dit record. Voeg er een toe en open dit paneel opnieuw.",
+      "it": "Questo record non ha ancora un PDF. Allegane uno e poi riapri questo pannello."
+    },
+    "titleLabel": {
+      "en": "Title",
+      "de": "Titel",
+      "fr": "Titre",
+      "es": "Título",
+      "pt-BR": "Título",
+      "nl": "Titel",
+      "it": "Titolo"
+    },
+    "signersLabel": {
+      "en": "Who signs",
+      "de": "Wer unterschreibt",
+      "fr": "Qui signe",
+      "es": "Quién firma",
+      "pt-BR": "Quem assina",
+      "nl": "Wie ondertekent",
+      "it": "Chi firma"
+    },
+    "nameLabel": {
+      "en": "Name",
+      "de": "Name",
+      "fr": "Nom",
+      "es": "Nombre",
+      "pt-BR": "Nome",
+      "nl": "Naam",
+      "it": "Nome"
+    },
+    "emailLabel": {
+      "en": "Email",
+      "de": "E-Mail",
+      "fr": "E-mail",
+      "es": "Correo electrónico",
+      "pt-BR": "E-mail",
+      "nl": "E-mail",
+      "it": "Email"
+    },
+    "addSigner": {
+      "en": "Add a person",
+      "de": "Person hinzufügen",
+      "fr": "Ajouter une personne",
+      "es": "Añadir una persona",
+      "pt-BR": "Adicionar uma pessoa",
+      "nl": "Iemand toevoegen",
+      "it": "Aggiungi una persona"
+    },
+    "removeSigner": {
+      "en": "Remove this person",
+      "de": "Diese Person entfernen",
+      "fr": "Retirer cette personne",
+      "es": "Quitar a esta persona",
+      "pt-BR": "Remover esta pessoa",
+      "nl": "Deze persoon verwijderen",
+      "it": "Rimuovi questa persona"
+    },
+    "messageLabel": {
+      "en": "Message (optional)",
+      "de": "Nachricht (optional)",
+      "fr": "Message (facultatif)",
+      "es": "Mensaje (opcional)",
+      "pt-BR": "Mensagem (opcional)",
+      "nl": "Bericht (optioneel)",
+      "it": "Messaggio (facoltativo)"
+    },
+    "autoNote": {
+      "en": "Each person gets a signature box and a date at the bottom of the last page.",
+      "de": "Jede Person erhält ein Unterschriftsfeld und ein Datum unten auf der letzten Seite.",
+      "fr": "Chaque personne reçoit une zone de signature et une date en bas de la dernière page.",
+      "es": "Cada persona recibe un recuadro de firma y una fecha al pie de la última página.",
+      "pt-BR": "Cada pessoa recebe um campo de assinatura e uma data no fim da última página.",
+      "nl": "Iedereen krijgt een handtekeningvak en een datum onderaan de laatste pagina.",
+      "it": "Ogni persona riceve un riquadro per la firma e una data in fondo all’ultima pagina."
+    },
+    "consent": {
+      "en": "When you send, the file and the names and addresses you typed go to ZuvoSign, which emails the people who sign.",
+      "de": "Beim Senden gehen die Datei und die eingegebenen Namen und Adressen an ZuvoSign. ZuvoSign schickt den Unterzeichnenden eine E-Mail.",
+      "fr": "À l’envoi, le fichier ainsi que les noms et adresses saisis sont transmis à ZuvoSign, qui écrit aux signataires.",
+      "es": "Al enviar, el archivo y los nombres y direcciones que escribiste llegan a ZuvoSign, que envía un correo a quienes firman.",
+      "pt-BR": "Ao enviar, o arquivo e os nomes e endereços que você digitou vão para o ZuvoSign, que manda um e-mail para quem assina.",
+      "nl": "Bij het versturen gaan het bestand en de namen en adressen die je typte naar ZuvoSign. ZuvoSign mailt de ondertekenaars.",
+      "it": "All’invio, il file e i nomi e gli indirizzi che hai scritto vanno a ZuvoSign, che manda un’email a chi firma."
+    },
+    "sendNow": {
+      "en": "Send for signature",
+      "de": "Zur Unterschrift senden",
+      "fr": "Envoyer à signer",
+      "es": "Enviar para firmar",
+      "pt-BR": "Enviar para assinatura",
+      "nl": "Ter ondertekening sturen",
+      "it": "Invia da firmare"
+    },
+    "sending": {
+      "en": "Sending…",
+      "de": "Wird gesendet…",
+      "fr": "Envoi…",
+      "es": "Enviando…",
+      "pt-BR": "Enviando…",
+      "nl": "Wordt verstuurd…",
+      "it": "Invio in corso…"
+    },
+    "sentText": {
+      "en": "Sent. ZuvoSign emailed the document to the people who sign.",
+      "de": "Gesendet. ZuvoSign hat das Dokument per E-Mail an die Unterzeichnenden geschickt.",
+      "fr": "Envoyé. ZuvoSign a transmis le document par e-mail aux signataires.",
+      "es": "Enviado. ZuvoSign mandó el documento por correo a quienes firman.",
+      "pt-BR": "Enviado. O ZuvoSign mandou o documento por e-mail para quem assina.",
+      "nl": "Verstuurd. ZuvoSign heeft het document gemaild naar de ondertekenaars.",
+      "it": "Inviato. ZuvoSign ha mandato il documento via email a chi firma."
+    },
+    "openInZuvo": {
+      "en": "Open in ZuvoSign",
+      "de": "In ZuvoSign öffnen",
+      "fr": "Ouvrir dans ZuvoSign",
+      "es": "Abrir en ZuvoSign",
+      "pt-BR": "Abrir no ZuvoSign",
+      "nl": "Openen in ZuvoSign",
+      "it": "Apri in ZuvoSign"
+    },
+    "latest": {
+      "en": "Requests for this record",
+      "de": "Anfragen zu diesem Datensatz",
+      "fr": "Demandes liées à cette fiche",
+      "es": "Solicitudes de este registro",
+      "pt-BR": "Solicitações deste registro",
+      "nl": "Verzoeken bij dit record",
+      "it": "Richieste di questo record"
+    },
+    "nothingYet": {
+      "en": "No requests yet.",
+      "de": "Noch keine Anfragen.",
+      "fr": "Aucune demande pour l’instant.",
+      "es": "Todavía no hay solicitudes.",
+      "pt-BR": "Nenhuma solicitação ainda.",
+      "nl": "Nog geen verzoeken.",
+      "it": "Ancora nessuna richiesta."
+    },
+    "refresh": {
+      "en": "Refresh",
+      "de": "Aktualisieren",
+      "fr": "Actualiser",
+      "es": "Actualizar",
+      "pt-BR": "Atualizar",
+      "nl": "Vernieuwen",
+      "it": "Aggiorna"
+    },
+    "remind": {
+      "en": "Remind",
+      "de": "Erinnern",
+      "fr": "Relancer",
+      "es": "Recordar",
+      "pt-BR": "Lembrar",
+      "nl": "Herinneren",
+      "it": "Sollecita"
+    },
+    "reminded": {
+      "en": "Reminder sent",
+      "de": "Erinnerung gesendet",
+      "fr": "Relance envoyée",
+      "es": "Recordatorio enviado",
+      "pt-BR": "Lembrete enviado",
+      "nl": "Herinnering verstuurd",
+      "it": "Sollecito inviato"
+    },
+    "stDraft": {
+      "en": "Draft",
+      "de": "Entwurf",
+      "fr": "Brouillon",
+      "es": "Borrador",
+      "pt-BR": "Rascunho",
+      "nl": "Concept",
+      "it": "Bozza"
+    },
+    "stSent": {
+      "en": "Waiting",
+      "de": "Wartet",
+      "fr": "En attente",
+      "es": "Pendiente",
+      "pt-BR": "Aguardando",
+      "nl": "Wacht",
+      "it": "In attesa"
+    },
+    "stCompleted": {
+      "en": "Completed",
+      "de": "Abgeschlossen",
+      "fr": "Terminé",
+      "es": "Completado",
+      "pt-BR": "Concluído",
+      "nl": "Afgerond",
+      "it": "Completato"
+    },
+    "stDeclined": {
+      "en": "Declined",
+      "de": "Abgelehnt",
+      "fr": "Refusé",
+      "es": "Rechazado",
+      "pt-BR": "Recusado",
+      "nl": "Geweigerd",
+      "it": "Rifiutato"
+    },
+    "stVoided": {
+      "en": "Revoked",
+      "de": "Widerrufen",
+      "fr": "Révoqué",
+      "es": "Revocado",
+      "pt-BR": "Revogado",
+      "nl": "Ingetrokken",
+      "it": "Revocato"
+    },
+    "stExpired": {
+      "en": "Expired",
+      "de": "Abgelaufen",
+      "fr": "Expiré",
+      "es": "Caducado",
+      "pt-BR": "Expirado",
+      "nl": "Verlopen",
+      "it": "Scaduto"
+    },
+    "signedBack": {
+      "en": "The signed PDF and its audit trail were added to this record.",
+      "de": "Das unterschriebene PDF und sein Prüfprotokoll wurden diesem Datensatz hinzugefügt.",
+      "fr": "Le PDF signé et son journal d’audit ont été ajoutés à cette fiche.",
+      "es": "El PDF firmado y su registro de auditoría se añadieron a este registro.",
+      "pt-BR": "O PDF assinado e a trilha de auditoria foram adicionados a este registro.",
+      "nl": "De ondertekende pdf en het auditspoor zijn aan dit record toegevoegd.",
+      "it": "Il PDF firmato e il suo registro di controllo sono stati aggiunti a questo record."
+    },
+    "signedNote": {
+      "en": "ZuvoSign: \"{title}\" is signed by everyone. The signed PDF and its audit trail are attached.",
+      "de": "ZuvoSign: „{title}“ ist von allen unterschrieben. Das unterschriebene PDF und sein Prüfprotokoll sind angehängt.",
+      "fr": "ZuvoSign : « {title} » est signé par tout le monde. Le PDF signé et son journal d’audit sont joints.",
+      "es": "ZuvoSign: «{title}» ya está firmado por todos. Se adjuntan el PDF firmado y su registro de auditoría.",
+      "pt-BR": "ZuvoSign: \"{title}\" foi assinado por todos. O PDF assinado e a trilha de auditoria estão anexados.",
+      "nl": "ZuvoSign: '{title}' is door iedereen ondertekend. De ondertekende pdf en het auditspoor zijn bijgevoegd.",
+      "it": "ZuvoSign: «{title}» è stato firmato da tutti. Il PDF firmato e il suo registro di controllo sono allegati."
+    },
+    "statusNote": {
+      "en": "ZuvoSign: \"{title}\" is now {status}.",
+      "de": "ZuvoSign: „{title}“ hat jetzt den Status {status}.",
+      "fr": "ZuvoSign : « {title} » a maintenant le statut {status}.",
+      "es": "ZuvoSign: «{title}» ahora está en estado {status}.",
+      "pt-BR": "ZuvoSign: \"{title}\" agora está com o status {status}.",
+      "nl": "ZuvoSign: '{title}' heeft nu de status {status}.",
+      "it": "ZuvoSign: «{title}» ora è nello stato {status}."
+    },
+    "downloadSigned": {
+      "en": "Signed PDF",
+      "de": "Unterschriebenes PDF",
+      "fr": "PDF signé",
+      "es": "PDF firmado",
+      "pt-BR": "PDF assinado",
+      "nl": "Ondertekende pdf",
+      "it": "PDF firmato"
+    },
+    "downloadTrail": {
+      "en": "Audit trail",
+      "de": "Prüfprotokoll",
+      "fr": "Journal d’audit",
+      "es": "Registro de auditoría",
+      "pt-BR": "Trilha de auditoria",
+      "nl": "Auditspoor",
+      "it": "Registro di controllo"
+    },
+    "errTitle": {
+      "en": "Give the document a title.",
+      "de": "Geben Sie dem Dokument einen Titel.",
+      "fr": "Donnez un titre au document.",
+      "es": "Ponle un título al documento.",
+      "pt-BR": "Dê um título ao documento.",
+      "nl": "Geef het document een titel.",
+      "it": "Dai un titolo al documento."
+    },
+    "errTitleLong": {
+      "en": "The title can have at most 150 characters.",
+      "de": "Der Titel darf höchstens 150 Zeichen haben.",
+      "fr": "Le titre peut contenir 150 caractères au maximum.",
+      "es": "El título puede tener 150 caracteres como máximo.",
+      "pt-BR": "O título pode ter no máximo 150 caracteres.",
+      "nl": "De titel mag hoogstens 150 tekens hebben.",
+      "it": "Il titolo può avere al massimo 150 caratteri."
+    },
+    "errNoSigner": {
+      "en": "Add at least one person who signs.",
+      "de": "Fügen Sie mindestens eine Person hinzu, die unterschreibt.",
+      "fr": "Ajoutez au moins une personne qui signe.",
+      "es": "Añade al menos una persona que firme.",
+      "pt-BR": "Adicione pelo menos uma pessoa que assina.",
+      "nl": "Voeg minstens één persoon toe die ondertekent.",
+      "it": "Aggiungi almeno una persona che firma."
+    },
+    "errTooMany": {
+      "en": "Up to 5 people here. For more, use ZuvoSign itself.",
+      "de": "Hier sind bis zu 5 Personen möglich. Für mehr nutzen Sie ZuvoSign direkt.",
+      "fr": "Jusqu’à 5 personnes ici. Pour plus, utilisez directement ZuvoSign.",
+      "es": "Aquí caben hasta 5 personas. Para más, usa ZuvoSign directamente.",
+      "pt-BR": "Até 5 pessoas aqui. Para mais, use o ZuvoSign diretamente.",
+      "nl": "Hier kunnen maximaal 5 personen. Gebruik ZuvoSign zelf voor meer.",
+      "it": "Qui fino a 5 persone. Per averne di più, usa direttamente ZuvoSign."
+    },
+    "errName": {
+      "en": "Type the person’s name.",
+      "de": "Geben Sie den Namen der Person ein.",
+      "fr": "Saisissez le nom de la personne.",
+      "es": "Escribe el nombre de la persona.",
+      "pt-BR": "Digite o nome da pessoa.",
+      "nl": "Typ de naam van de persoon.",
+      "it": "Scrivi il nome della persona."
+    },
+    "errEmail": {
+      "en": "Check this email address.",
+      "de": "Prüfen Sie diese E-Mail-Adresse.",
+      "fr": "Vérifiez cette adresse e-mail.",
+      "es": "Revisa esta dirección de correo.",
+      "pt-BR": "Confira este endereço de e-mail.",
+      "nl": "Controleer dit e-mailadres.",
+      "it": "Controlla questo indirizzo email."
+    },
+    "errTwice": {
+      "en": "This address is already in the list.",
+      "de": "Diese Adresse steht schon in der Liste.",
+      "fr": "Cette adresse figure déjà dans la liste.",
+      "es": "Esta dirección ya está en la lista.",
+      "pt-BR": "Este endereço já está na lista.",
+      "nl": "Dit adres staat al in de lijst.",
+      "it": "Questo indirizzo è già nell’elenco."
+    },
+    "errMessage": {
+      "en": "The message can have at most 2,000 characters.",
+      "de": "Die Nachricht darf höchstens 2.000 Zeichen haben.",
+      "fr": "Le message peut contenir 2 000 caractères au maximum.",
+      "es": "El mensaje puede tener 2000 caracteres como máximo.",
+      "pt-BR": "A mensagem pode ter no máximo 2.000 caracteres.",
+      "nl": "Het bericht mag hoogstens 2.000 tekens hebben.",
+      "it": "Il messaggio può avere al massimo 2.000 caratteri."
+    },
+    "errNoFile": {
+      "en": "Choose a PDF first.",
+      "de": "Wählen Sie zuerst ein PDF.",
+      "fr": "Choisissez d’abord un PDF.",
+      "es": "Elige primero un PDF.",
+      "pt-BR": "Escolha um PDF primeiro.",
+      "nl": "Kies eerst een pdf.",
+      "it": "Scegli prima un PDF."
+    },
+    "errNotPdf": {
+      "en": "This file is not a PDF.",
+      "de": "Diese Datei ist kein PDF.",
+      "fr": "Ce fichier n’est pas un PDF.",
+      "es": "Este archivo no es un PDF.",
+      "pt-BR": "Este arquivo não é um PDF.",
+      "nl": "Dit bestand is geen pdf.",
+      "it": "Questo file non è un PDF."
+    },
+    "errTooBig": {
+      "en": "The file is larger than {mb} MB.",
+      "de": "Die Datei ist größer als {mb} MB.",
+      "fr": "Le fichier dépasse {mb} Mo.",
+      "es": "El archivo pesa más de {mb} MB.",
+      "pt-BR": "O arquivo tem mais de {mb} MB.",
+      "nl": "Het bestand is groter dan {mb} MB.",
+      "it": "Il file supera {mb} MB."
+    },
+    "errNoKey": {
+      "en": "Ask your admin to add a ZuvoSign API key in this app’s settings.",
+      "de": "Bitten Sie Ihre Administration, in den Einstellungen dieser App einen ZuvoSign-API-Schlüssel einzutragen.",
+      "fr": "Demandez à votre administrateur d’ajouter une clé API ZuvoSign dans les réglages de cette app.",
+      "es": "Pide a tu administrador que añada una clave de API de ZuvoSign en los ajustes de esta app.",
+      "pt-BR": "Peça ao administrador para adicionar uma chave de API do ZuvoSign nas configurações deste app.",
+      "nl": "Vraag je beheerder om een ZuvoSign-API-sleutel toe te voegen in de instellingen van deze app.",
+      "it": "Chiedi all’amministratore di aggiungere una chiave API di ZuvoSign nelle impostazioni di questa app."
+    },
+    "errKeyBad": {
+      "en": "ZuvoSign did not accept the API key. Ask your admin to check it.",
+      "de": "ZuvoSign hat den API-Schlüssel nicht angenommen. Bitten Sie Ihre Administration, ihn zu prüfen.",
+      "fr": "ZuvoSign n’a pas accepté la clé API. Demandez à votre administrateur de la vérifier.",
+      "es": "ZuvoSign no aceptó la clave de API. Pide a tu administrador que la revise.",
+      "pt-BR": "O ZuvoSign não aceitou a chave de API. Peça ao administrador para conferi-la.",
+      "nl": "ZuvoSign heeft de API-sleutel niet geaccepteerd. Vraag je beheerder om hem te controleren.",
+      "it": "ZuvoSign non ha accettato la chiave API. Chiedi all’amministratore di controllarla."
+    },
+    "errPaused": {
+      "en": "ZuvoSign has paused this app for now. Your documents are safe; use zuvosign.com in the meantime.",
+      "de": "ZuvoSign hat diese App vorübergehend pausiert. Ihre Dokumente sind sicher. Nutzen Sie bis dahin zuvosign.com.",
+      "fr": "ZuvoSign a mis cette app en pause pour le moment. Vos documents sont en sécurité ; utilisez zuvosign.com en attendant.",
+      "es": "ZuvoSign ha pausado esta app por ahora. Tus documentos están a salvo; mientras tanto, usa zuvosign.com.",
+      "pt-BR": "O ZuvoSign pausou este app por enquanto. Seus documentos estão seguros; enquanto isso, use zuvosign.com.",
+      "nl": "ZuvoSign heeft deze app tijdelijk gepauzeerd. Je documenten zijn veilig; gebruik zolang zuvosign.com.",
+      "it": "ZuvoSign ha messo in pausa questa app per ora. I tuoi documenti sono al sicuro; nel frattempo usa zuvosign.com."
+    },
+    "errLimit": {
+      "en": "Too many requests right now. Wait a minute and try again.",
+      "de": "Gerade sind es zu viele Anfragen. Warten Sie eine Minute und versuchen Sie es noch einmal.",
+      "fr": "Trop de demandes pour le moment. Patientez une minute, puis réessayez.",
+      "es": "Hay demasiadas solicitudes ahora mismo. Espera un minuto e inténtalo de nuevo.",
+      "pt-BR": "Muitas solicitações agora. Espere um minuto e tente de novo.",
+      "nl": "Er zijn nu te veel verzoeken. Wacht een minuut en probeer het opnieuw.",
+      "it": "Troppe richieste in questo momento. Aspetta un minuto e riprova."
+    },
+    "errNetwork": {
+      "en": "ZuvoSign could not be reached. Check your connection and try again.",
+      "de": "ZuvoSign ist nicht erreichbar. Prüfen Sie Ihre Verbindung und versuchen Sie es noch einmal.",
+      "fr": "ZuvoSign est injoignable. Vérifiez votre connexion et réessayez.",
+      "es": "No se puede contactar con ZuvoSign. Revisa tu conexión e inténtalo de nuevo.",
+      "pt-BR": "Não foi possível acessar o ZuvoSign. Verifique sua conexão e tente de novo.",
+      "nl": "ZuvoSign is niet bereikbaar. Controleer je verbinding en probeer het opnieuw.",
+      "it": "ZuvoSign non è raggiungibile. Controlla la connessione e riprova."
+    },
+    "errGeneric": {
+      "en": "Something went wrong. Refresh the page and try again.",
+      "de": "Etwas ist schiefgelaufen. Laden Sie die Seite neu und versuchen Sie es noch einmal.",
+      "fr": "Un problème est survenu. Actualisez la page et réessayez.",
+      "es": "Algo salió mal. Recarga la página e inténtalo de nuevo.",
+      "pt-BR": "Algo deu errado. Recarregue a página e tente de novo.",
+      "nl": "Er ging iets mis. Vernieuw de pagina en probeer het opnieuw.",
+      "it": "Qualcosa è andato storto. Ricarica la pagina e riprova."
+    },
+    "errGone": {
+      "en": "This request is no longer in your ZuvoSign account.",
+      "de": "Diese Anfrage ist nicht mehr in Ihrem ZuvoSign-Konto.",
+      "fr": "Cette demande ne figure plus dans votre compte ZuvoSign.",
+      "es": "Esta solicitud ya no está en tu cuenta de ZuvoSign.",
+      "pt-BR": "Esta solicitação não está mais na sua conta do ZuvoSign.",
+      "nl": "Dit verzoek staat niet meer in je ZuvoSign-account.",
+      "it": "Questa richiesta non è più nel tuo account ZuvoSign."
+    },
+    "checkTitle": {
+      "en": "Check signatures",
+      "de": "Unterschriften prüfen",
+      "fr": "Vérifier les signatures",
+      "es": "Comprobar firmas",
+      "pt-BR": "Verificar assinaturas",
+      "nl": "Handtekeningen controleren",
+      "it": "Verifica le firme"
+    },
+    "checking": {
+      "en": "Checking…",
+      "de": "Wird geprüft…",
+      "fr": "Vérification…",
+      "es": "Comprobando…",
+      "pt-BR": "Verificando…",
+      "nl": "Wordt gecontroleerd…",
+      "it": "Verifica in corso…"
+    },
+    "checkConsent": {
+      "en": "The file goes to ZuvoSign for the check and is not kept there.",
+      "de": "Die Datei geht zur Prüfung an ZuvoSign und wird dort nicht gespeichert.",
+      "fr": "Le fichier est envoyé à ZuvoSign pour la vérification et n’y est pas conservé.",
+      "es": "El archivo va a ZuvoSign para comprobarlo y no se guarda allí.",
+      "pt-BR": "O arquivo vai para o ZuvoSign para a verificação e não fica guardado lá.",
+      "nl": "Het bestand gaat voor de controle naar ZuvoSign en wordt daar niet bewaard.",
+      "it": "Il file va a ZuvoSign per la verifica e non viene conservato lì."
+    },
+    "vIntact": {
+      "en": "Signed, and unchanged since it was signed.",
+      "de": "Unterschrieben und seit der Unterschrift unverändert.",
+      "fr": "Signé, et inchangé depuis la signature.",
+      "es": "Firmado y sin cambios desde la firma.",
+      "pt-BR": "Assinado e sem alterações desde a assinatura.",
+      "nl": "Ondertekend en sinds de ondertekening ongewijzigd.",
+      "it": "Firmato e non modificato dopo la firma."
+    },
+    "vChanged": {
+      "en": "Changed after it was signed.",
+      "de": "Nach der Unterschrift geändert.",
+      "fr": "Modifié après la signature.",
+      "es": "Modificado después de la firma.",
+      "pt-BR": "Alterado depois da assinatura.",
+      "nl": "Gewijzigd na de ondertekening.",
+      "it": "Modificato dopo la firma."
+    },
+    "vNotSigned": {
+      "en": "No signatures were found in this file.",
+      "de": "In dieser Datei wurden keine Unterschriften gefunden.",
+      "fr": "Aucune signature n’a été trouvée dans ce fichier.",
+      "es": "No se encontraron firmas en este archivo.",
+      "pt-BR": "Nenhuma assinatura foi encontrada neste arquivo.",
+      "nl": "Er zijn geen handtekeningen in dit bestand gevonden.",
+      "it": "In questo file non sono state trovate firme."
+    },
+    "vUnknown": {
+      "en": "This file could not be checked.",
+      "de": "Diese Datei konnte nicht geprüft werden.",
+      "fr": "Ce fichier n’a pas pu être vérifié.",
+      "es": "No se pudo comprobar este archivo.",
+      "pt-BR": "Não foi possível verificar este arquivo.",
+      "nl": "Dit bestand kon niet worden gecontroleerd.",
+      "it": "Non è stato possibile verificare questo file."
+    },
+    "vSigners": {
+      "en": "Signed by",
+      "de": "Unterschrieben von",
+      "fr": "Signé par",
+      "es": "Firmado por",
+      "pt-BR": "Assinado por",
+      "nl": "Ondertekend door",
+      "it": "Firmato da"
+    },
+    "vFull": {
+      "en": "Full report on zuvosign.com",
+      "de": "Vollständiger Bericht auf zuvosign.com",
+      "fr": "Rapport complet sur zuvosign.com",
+      "es": "Informe completo en zuvosign.com",
+      "pt-BR": "Relatório completo em zuvosign.com",
+      "nl": "Volledig rapport op zuvosign.com",
+      "it": "Rapporto completo su zuvosign.com"
+    },
+    "savedNext": {
+      "en": "The signed copy was saved next to the original as {name}.",
+      "de": "Die unterschriebene Kopie wurde neben dem Original als {name} gespeichert.",
+      "fr": "La copie signée a été enregistrée à côté de l’original sous le nom {name}.",
+      "es": "La copia firmada se guardó junto al original como {name}.",
+      "pt-BR": "A cópia assinada foi salva ao lado do original como {name}.",
+      "nl": "De ondertekende kopie is naast het origineel opgeslagen als {name}.",
+      "it": "La copia firmata è stata salvata accanto all’originale come {name}."
+    },
+    "settingsTitle": {
+      "en": "ZuvoSign",
+      "de": "ZuvoSign",
+      "fr": "ZuvoSign",
+      "es": "ZuvoSign",
+      "pt-BR": "ZuvoSign",
+      "nl": "ZuvoSign",
+      "it": "ZuvoSign"
+    },
+    "apiKeyLabel": {
+      "en": "ZuvoSign API key",
+      "de": "ZuvoSign-API-Schlüssel",
+      "fr": "Clé API ZuvoSign",
+      "es": "Clave de API de ZuvoSign",
+      "pt-BR": "Chave de API do ZuvoSign",
+      "nl": "ZuvoSign-API-sleutel",
+      "it": "Chiave API di ZuvoSign"
+    },
+    "apiKeyHelp": {
+      "en": "Make a key in ZuvoSign under Developers. It needs the read, files, write and send permissions. It starts with zs_live_ or zs_test_.",
+      "de": "Erstellen Sie einen Schlüssel in ZuvoSign unter „Entwickler“. Er braucht die Rechte Lesen, Dateien, Schreiben und Senden. Er beginnt mit zs_live_ oder zs_test_.",
+      "fr": "Créez une clé dans ZuvoSign, rubrique Développeurs. Elle doit avoir les droits lecture, fichiers, écriture et envoi. Elle commence par zs_live_ ou zs_test_.",
+      "es": "Crea una clave en ZuvoSign, en Desarrolladores. Necesita los permisos de lectura, archivos, escritura y envío. Empieza por zs_live_ o zs_test_.",
+      "pt-BR": "Crie uma chave no ZuvoSign, em Desenvolvedores. Ela precisa das permissões de leitura, arquivos, escrita e envio. Ela começa com zs_live_ ou zs_test_.",
+      "nl": "Maak een sleutel in ZuvoSign onder Ontwikkelaars. Hij heeft de rechten lezen, bestanden, schrijven en versturen nodig. Hij begint met zs_live_ of zs_test_.",
+      "it": "Crea una chiave in ZuvoSign, nella sezione Sviluppatori. Le servono i permessi di lettura, file, scrittura e invio. Inizia con zs_live_ o zs_test_."
+    },
+    "keyStored": {
+      "en": "A key is saved. Type a new one to replace it.",
+      "de": "Ein Schlüssel ist gespeichert. Geben Sie einen neuen ein, um ihn zu ersetzen.",
+      "fr": "Une clé est enregistrée. Saisissez-en une nouvelle pour la remplacer.",
+      "es": "Hay una clave guardada. Escribe una nueva para reemplazarla.",
+      "pt-BR": "Há uma chave salva. Digite uma nova para substituí-la.",
+      "nl": "Er is een sleutel opgeslagen. Typ een nieuwe om hem te vervangen.",
+      "it": "Una chiave è salvata. Scrivine una nuova per sostituirla."
+    },
+    "keyBadShape": {
+      "en": "This does not look like a ZuvoSign API key.",
+      "de": "Das sieht nicht wie ein ZuvoSign-API-Schlüssel aus.",
+      "fr": "Cela ne ressemble pas à une clé API ZuvoSign.",
+      "es": "Esto no parece una clave de API de ZuvoSign.",
+      "pt-BR": "Isto não parece uma chave de API do ZuvoSign.",
+      "nl": "Dit lijkt geen ZuvoSign-API-sleutel.",
+      "it": "Questa non sembra una chiave API di ZuvoSign."
+    },
+    "save": {
+      "en": "Save",
+      "de": "Speichern",
+      "fr": "Enregistrer",
+      "es": "Guardar",
+      "pt-BR": "Salvar",
+      "nl": "Opslaan",
+      "it": "Salva"
+    },
+    "saved": {
+      "en": "Saved",
+      "de": "Gespeichert",
+      "fr": "Enregistré",
+      "es": "Guardado",
+      "pt-BR": "Salvo",
+      "nl": "Opgeslagen",
+      "it": "Salvato"
+    },
+    "removeKey": {
+      "en": "Remove the key",
+      "de": "Schlüssel entfernen",
+      "fr": "Supprimer la clé",
+      "es": "Quitar la clave",
+      "pt-BR": "Remover a chave",
+      "nl": "Sleutel verwijderen",
+      "it": "Rimuovi la chiave"
+    },
+    "testKey": {
+      "en": "Check the key",
+      "de": "Schlüssel prüfen",
+      "fr": "Tester la clé",
+      "es": "Comprobar la clave",
+      "pt-BR": "Testar a chave",
+      "nl": "Sleutel controleren",
+      "it": "Verifica la chiave"
+    },
+    "keyOk": {
+      "en": "The key works.",
+      "de": "Der Schlüssel funktioniert.",
+      "fr": "La clé fonctionne.",
+      "es": "La clave funciona.",
+      "pt-BR": "A chave funciona.",
+      "nl": "De sleutel werkt.",
+      "it": "La chiave funziona."
+    },
+    "personalHelp": {
+      "en": "Each person uses their own ZuvoSign account, so nobody sees another person’s documents.",
+      "de": "Jede Person nutzt ihr eigenes ZuvoSign-Konto. So sieht niemand die Dokumente anderer.",
+      "fr": "Chaque personne utilise son propre compte ZuvoSign : personne ne voit les documents des autres.",
+      "es": "Cada persona usa su propia cuenta de ZuvoSign, así nadie ve los documentos de otra.",
+      "pt-BR": "Cada pessoa usa a própria conta do ZuvoSign, então ninguém vê os documentos de outra pessoa.",
+      "nl": "Iedereen gebruikt een eigen ZuvoSign-account, dus niemand ziet de documenten van een ander.",
+      "it": "Ogni persona usa il proprio account ZuvoSign, così nessuno vede i documenti degli altri."
+    },
+    "adminEnabled": {
+      "en": "Let people in this organisation use ZuvoSign",
+      "de": "Personen in dieser Organisation dürfen ZuvoSign nutzen",
+      "fr": "Autoriser les personnes de cette organisation à utiliser ZuvoSign",
+      "es": "Permitir que las personas de esta organización usen ZuvoSign",
+      "pt-BR": "Permitir que as pessoas desta organização usem o ZuvoSign",
+      "nl": "Mensen in deze organisatie mogen ZuvoSign gebruiken",
+      "it": "Consenti alle persone di questa organizzazione di usare ZuvoSign"
+    },
+    "adminGroups": {
+      "en": "Only these groups (empty: everyone)",
+      "de": "Nur diese Gruppen (leer: alle)",
+      "fr": "Seulement ces groupes (vide : tout le monde)",
+      "es": "Solo estos grupos (vacío: todos)",
+      "pt-BR": "Somente estes grupos (vazio: todos)",
+      "nl": "Alleen deze groepen (leeg: iedereen)",
+      "it": "Solo questi gruppi (vuoto: tutti)"
+    },
+    "adminSaveSigned": {
+      "en": "Save the signed copy next to the original when everyone has signed",
+      "de": "Die unterschriebene Kopie neben dem Original speichern, wenn alle unterschrieben haben",
+      "fr": "Enregistrer la copie signée à côté de l’original quand tout le monde a signé",
+      "es": "Guardar la copia firmada junto al original cuando todos hayan firmado",
+      "pt-BR": "Salvar a cópia assinada ao lado do original quando todos tiverem assinado",
+      "nl": "De ondertekende kopie naast het origineel opslaan als iedereen heeft ondertekend",
+      "it": "Salva la copia firmata accanto all’originale quando tutti hanno firmato"
+    },
+    "notAllowed": {
+      "en": "Your admin has not opened ZuvoSign for you.",
+      "de": "Ihre Administration hat ZuvoSign für Sie nicht freigegeben.",
+      "fr": "Votre administrateur n’a pas ouvert ZuvoSign pour vous.",
+      "es": "Tu administrador no ha activado ZuvoSign para ti.",
+      "pt-BR": "O administrador não liberou o ZuvoSign para você.",
+      "nl": "Je beheerder heeft ZuvoSign niet voor je opengezet.",
+      "it": "L’amministratore non ha attivato ZuvoSign per te."
+    },
+    "connectFirst": {
+      "en": "Add your ZuvoSign API key in your personal settings first.",
+      "de": "Tragen Sie zuerst Ihren ZuvoSign-API-Schlüssel in Ihren persönlichen Einstellungen ein.",
+      "fr": "Ajoutez d’abord votre clé API ZuvoSign dans vos réglages personnels.",
+      "es": "Primero añade tu clave de API de ZuvoSign en tus ajustes personales.",
+      "pt-BR": "Primeiro adicione sua chave de API do ZuvoSign nas suas configurações pessoais.",
+      "nl": "Voeg eerst je ZuvoSign-API-sleutel toe in je persoonlijke instellingen.",
+      "it": "Prima aggiungi la tua chiave API di ZuvoSign nelle impostazioni personali."
+    },
+    "close": {
+      "en": "Close",
+      "de": "Schließen",
+      "fr": "Fermer",
+      "es": "Cerrar",
+      "pt-BR": "Fechar",
+      "nl": "Sluiten",
+      "it": "Chiudi"
+    },
+    "cancel": {
+      "en": "Cancel",
+      "de": "Abbrechen",
+      "fr": "Annuler",
+      "es": "Cancelar",
+      "pt-BR": "Cancelar",
+      "nl": "Annuleren",
+      "it": "Annulla"
+    },
+    "signedSuffix": {
+      "en": "signed",
+      "de": "unterschrieben",
+      "fr": "signé",
+      "es": "firmado",
+      "pt-BR": "assinado",
+      "nl": "ondertekend",
+      "it": "firmato"
+    },
+    "latestFile": {
+      "en": "Requests for this file",
+      "de": "Anfragen zu dieser Datei",
+      "fr": "Demandes liées à ce fichier",
+      "es": "Solicitudes de este archivo",
+      "pt-BR": "Solicitações deste arquivo",
+      "nl": "Verzoeken bij dit bestand",
+      "it": "Richieste di questo file"
+    }
+  }
+}

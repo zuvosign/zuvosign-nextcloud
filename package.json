@@ -1,0 +1,21 @@
+{
+  "name": "zuvosign-nextcloud-build",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Builds the ZuvoSign Nextcloud app's browser script (js/zuvosign-files.mjs) and its translations.",
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@nextcloud/axios": "2.6.0",
+    "@nextcloud/files": "4.2.1",
+    "@nextcloud/l10n": "3.4.1",
+    "@nextcloud/router": "3.2.0",
+    "esbuild": "0.28.2"
+  },
+  "overrides": {
+    "minimatch@>=7": "^11.0.22"
+  }
+}
