@@ -14,7 +14,9 @@
 
 **Check signatures.** Choose a signed PDF to see whether it is signed, who signed it and whether it changed after signing.
 
-**What you need.** A ZuvoSign account and an API key, made in ZuvoSign under Developers with the read, files, write and send permissions. Each person adds their own key in their personal settings, so nobody sees another person's documents. ZuvoSign has a Free plan and a paid Pro plan; this app itself is free and open source.
+**What you need.** A ZuvoSign account and an API key, made in ZuvoSign under Developers with the read, files, write and send permissions. Each person adds their own key in their personal settings, so nobody sees another person's documents. The Free plan gives solo businesses and freelancers free unlimited eSign (fair use applies) and needs no card. This app itself is free and open source.
+
+**For developers.** ZuvoSign is also an eSignature API: send documents, embed signing in your own website or app, follow each step with webhooks and download the signed PDF. Test mode is free and emails nobody.
 
 **What leaves your server.** Only when you choose Send or Check: the chosen file, the title and message you type and the names and email addresses of the people who sign go to ZuvoSign (api.zuvosign.com). A checked file is not kept there. Nothing is sent in the background, except that the app asks ZuvoSign every 15 minutes about requests that are still waiting, to save the signed copy.
 
@@ -29,6 +31,9 @@ Signatures made this way are simple electronic signatures (SES) under eIDAS, the
 	<website>https://zuvosign.com</website>
 	<bugs>https://github.com/zuvosign/zuvosign-nextcloud/issues</bugs>
 	<repository type="git">https://github.com/zuvosign/zuvosign-nextcloud</repository>
+	<screenshot>https://raw.githubusercontent.com/zuvosign/zuvosign-nextcloud/v1.0.0/assets/free-unlimited-esign.png</screenshot>
+	<screenshot>https://raw.githubusercontent.com/zuvosign/zuvosign-nextcloud/v1.0.0/assets/verify-signed-pdf.png</screenshot>
+	<screenshot>https://raw.githubusercontent.com/zuvosign/zuvosign-nextcloud/v1.0.0/assets/esignature-api.png</screenshot>
 	<dependencies>
 		<php min-version="8.2"/>
 		<nextcloud min-version="33" max-version="35"/>

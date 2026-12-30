@@ -1,5 +1,7 @@
 # ZuvoSign: send for signature and check signatures from your files
 
+![Free unlimited eSign with ZuvoSign](https://raw.githubusercontent.com/zuvosign/zuvosign-nextcloud/main/assets/free-unlimited-esign.png)
+
 A Nextcloud app. Send a PDF for signature and check signed PDFs from the file menu of your own server.
 
 - **Send for signature**: choose a PDF, type who signs (up to 5 people), send. Each person gets an email with a
@@ -9,8 +11,8 @@ A Nextcloud app. Send a PDF for signature and check signed PDFs from the file me
 - **Each person their own account**: everyone adds their own ZuvoSign API key in their personal settings, so nobody
   sees another person's documents. Admins choose which groups may use the app.
 
-You need a ZuvoSign account and an API key (made in ZuvoSign under Developers, with the read, write and send
-permissions). This app is free and open source (AGPL-3.0-or-later). It is a connector only: the signing service
+You need a ZuvoSign account and an API key (made in ZuvoSign under Developers, with the read, files, write and
+send permissions). This app is free and open source (AGPL-3.0-or-later). It is a connector only: the signing service
 itself runs at ZuvoSign.
 
 ## What leaves your server
